@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <title>Text Editor</title>
+        <style>
+            body{
+                text-align: center; 
+            }
+button{
+    border-color:rgb(89, 100, 104);
+    background-color:rgb(182, 128, 155);
+  
+            color: white;              /* Button ke text ka color (White) */
+            padding: 5px 10px;        /* Button ke andar ki jagah */
+            cursor: pointer; 
+}
+textarea{
+    border-color:rgb(133, 105, 148);
+   box-shadow: inset;
+
+   
+}
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>TEXT EDITOR</h1>
+        </header>
+        <main>
+            <section>
+                <div class="button-container">
+                    <button onclick="Bold()"title="Bold Text">Bold</button>
+                    <button onclick="Italic()"title="Italic Text">Italic</button>
+                    <button onclick="Left()"title="Left Align"> &#9776;</button>
+                    <button onclick="Center()"title="Center Align">&#9783;</button>
+                    <button onclick="Right()"title="Right Align">&#8801;</button>
+                    <button onclick="UpperCase()"title="UpperCase">UpperCase</button>
+                    <button onclick="LowerCase()"title="LowerCase">LowerCase</button>
+                    <button onclick="capitalize()"title="Capitalize">Capitalize</button>
+                    <button onclick="Clear()"title="Clear Text">Clear Text</button>
+                   
+                </div>
+                <div>
+                     <textarea id="textarea1" rows="10" cols="78"autocomplete=""autofocus=""placeholder="write text here......"required=""></textarea>
+                </div>
+            </section>
+        </main>
+        <script>
+            function Bold(){
+                document.getElementById("textarea1").style.fontWeight="bold";
+            }
+            function Italic(){
+                document.getElementById("textarea1").style.fontStyle="Italic";
+            }
+            function Left(){
+                document.getElementById("textarea1").style.textAlign="Left";
+            }
+            function Center(){
+                document.getElementById("textarea1").style.textAlign="Center";
+            }
+            function Right(){
+                document.getElementById("textarea1").style.textAlign="Right";
+            }
+            function UpperCase(){
+                document.getElementById("textarea1").style.textTransform="Uppercase";
+            }
+            function LowerCase(){
+                document.getElementById("textarea1").style.textTransform="Lowercase";
+            }
+            function capitalize(){
+                document.getElementById("textarea1").style.textTransform="Capitalize";
+            }
+            function Clear(){
+                document.getElementById("textarea1").style.fontWeight="normal";
+                document.getElementById("textarea1").style.textAlign="left";
+                document.getElementById("textarea1").style.fontStyle="normal";
+                document.getElementById("textarea1").style.textTransform="Capitalize";
+                document.getElementById("textarea1").value="";
+            }
+            
+        </script>
+    </body>
+</html>
